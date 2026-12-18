@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/bazi-api-8pr4.onrender.com.ico",
     "slug": "bazi",
     "status": "up",
-    "uptime": "63.27%",
-    "uptimeDay": "100.00%",
+    "uptime": "63.34%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.27%",
-    "time": 7446,
-    "timeDay": 326,
-    "timeWeek": 11733,
-    "timeMonth": 12725,
-    "timeYear": 7446,
+    "uptimeYear": "63.34%",
+    "time": 7426,
+    "timeDay": 362,
+    "timeWeek": 9475,
+    "timeMonth": 12280,
+    "timeYear": 7426,
     "dailyMinutesDown": {
       "2026-03-10": 214,
       "2026-04-19": 33,
@@ -133,7 +133,8 @@
       "2026-04-30": 1440,
       "2026-04-29": 1440,
       "2026-04-28": 1440,
-      "2026-04-27": 195
+      "2026-04-27": 195,
+      "2026-12-18": 0
     }
   },
   {
@@ -169,7 +170,7 @@
     "uptimeYear": "100.00%",
     "time": 1337,
     "timeDay": 709,
-    "timeWeek": 1161,
+    "timeWeek": 1183,
     "timeMonth": 1126,
     "timeYear": 1337,
     "dailyMinutesDown": {}
@@ -187,8 +188,8 @@
     "uptimeYear": "99.98%",
     "time": 673,
     "timeDay": 354,
-    "timeWeek": 619,
-    "timeMonth": 604,
+    "timeWeek": 593,
+    "timeMonth": 603,
     "timeYear": 673,
     "dailyMinutesDown": {
       "2026-05-04": 73
@@ -207,8 +208,8 @@
     "uptimeYear": "99.96%",
     "time": 776,
     "timeDay": 460,
-    "timeWeek": 719,
-    "timeMonth": 816,
+    "timeWeek": 697,
+    "timeMonth": 813,
     "timeYear": 776,
     "dailyMinutesDown": {
       "2026-04-29": 201
@@ -220,16 +221,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/fengshui-da-house.lovable.app.ico",
     "slug": "bazi",
     "status": "up",
-    "uptime": "63.27%",
-    "uptimeDay": "100.00%",
+    "uptime": "63.34%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.27%",
-    "time": 7446,
-    "timeDay": 326,
-    "timeWeek": 11733,
-    "timeMonth": 12725,
-    "timeYear": 7446,
+    "uptimeYear": "63.34%",
+    "time": 7426,
+    "timeDay": 362,
+    "timeWeek": 9475,
+    "timeMonth": 12280,
+    "timeYear": 7426,
     "dailyMinutesDown": {
       "2026-03-10": 214,
       "2026-04-19": 33,
@@ -348,7 +349,8 @@
       "2026-04-30": 1440,
       "2026-04-29": 1440,
       "2026-04-28": 1440,
-      "2026-04-27": 195
+      "2026-04-27": 195,
+      "2026-12-18": 0
     }
   }
 ]
