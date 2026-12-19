@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/bazi-api-8pr4.onrender.com.ico",
     "slug": "bazi",
     "status": "up",
-    "uptime": "63.34%",
-    "uptimeDay": "99.97%",
+    "uptime": "63.38%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.34%",
-    "time": 7426,
-    "timeDay": 362,
-    "timeWeek": 9475,
-    "timeMonth": 12280,
-    "timeYear": 7426,
+    "uptimeYear": "63.38%",
+    "time": 7407,
+    "timeDay": 442,
+    "timeWeek": 8476,
+    "timeMonth": 11906,
+    "timeYear": 7407,
     "dailyMinutesDown": {
       "2026-03-10": 214,
       "2026-04-19": 33,
@@ -133,8 +133,7 @@
       "2026-04-30": 1440,
       "2026-04-29": 1440,
       "2026-04-28": 1440,
-      "2026-04-27": 195,
-      "2026-12-18": 0
+      "2026-04-27": 195
     }
   },
   {
@@ -169,9 +168,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1337,
-    "timeDay": 709,
-    "timeWeek": 1183,
-    "timeMonth": 1126,
+    "timeDay": 1079,
+    "timeWeek": 1170,
+    "timeMonth": 1125,
     "timeYear": 1337,
     "dailyMinutesDown": {}
   },
@@ -186,11 +185,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 673,
-    "timeDay": 354,
-    "timeWeek": 593,
-    "timeMonth": 603,
-    "timeYear": 673,
+    "time": 672,
+    "timeDay": 565,
+    "timeWeek": 590,
+    "timeMonth": 602,
+    "timeYear": 672,
     "dailyMinutesDown": {
       "2026-05-04": 73
     }
@@ -206,11 +205,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 776,
-    "timeDay": 460,
-    "timeWeek": 697,
-    "timeMonth": 813,
-    "timeYear": 776,
+    "time": 775,
+    "timeDay": 670,
+    "timeWeek": 693,
+    "timeMonth": 808,
+    "timeYear": 775,
     "dailyMinutesDown": {
       "2026-04-29": 201
     }
@@ -221,16 +220,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/fengshui-da-house.lovable.app.ico",
     "slug": "bazi",
     "status": "up",
-    "uptime": "63.34%",
-    "uptimeDay": "99.97%",
+    "uptime": "63.38%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.34%",
-    "time": 7426,
-    "timeDay": 362,
-    "timeWeek": 9475,
-    "timeMonth": 12280,
-    "timeYear": 7426,
+    "uptimeYear": "63.38%",
+    "time": 7407,
+    "timeDay": 442,
+    "timeWeek": 8476,
+    "timeMonth": 11906,
+    "timeYear": 7407,
     "dailyMinutesDown": {
       "2026-03-10": 214,
       "2026-04-19": 33,
@@ -349,8 +348,7 @@
       "2026-04-30": 1440,
       "2026-04-29": 1440,
       "2026-04-28": 1440,
-      "2026-04-27": 195,
-      "2026-12-18": 0
+      "2026-04-27": 195
     }
   }
 ]
